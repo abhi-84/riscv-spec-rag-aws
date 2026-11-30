@@ -1,14 +1,12 @@
 """
 ingest.py - Build the vector store from PDF documents (RISC-V specs).
 
-Changes vs. the original Insurellm POC ingest:
   1. Reads PDFs instead of markdown. Docling converts each PDF to markdown, page by page.
   2. Converted markdown is cached in CONVERTED_PATH, so PDFs are parsed only once.
   3. Each PDF is split into sections of PAGES_PER_SECTION pages before LLM chunking
      (a 100+ page document cannot be rewritten into chunks in a single LLM reply).
   4. Every chunk keeps metadata: source file, doc type (sub-folder), page range.
   5. Embeddings and Chroma inserts run in batches (API request-size limits).
-Unchanged: LLM-based chunking with headline/summary/original text, OpenAI embeddings, Chroma.
 
 Folder layout expected (folder name = doc "type"):
   knowledge-base-riscv/
