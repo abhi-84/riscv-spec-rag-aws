@@ -4,7 +4,7 @@ terraform {
     aws = { source = "hashicorp/aws", version = "~> 6.27" }
   }
   backend "s3" {
-    bucket       = "riscv-spec-tfstate-51e315"  
+    bucket       = "riscv-spec-tfstate-51e315"
     key          = "riscv-spec-rag/terraform.tfstate"
     region       = "us-east-1"
     encrypt      = true
