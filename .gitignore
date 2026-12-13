@@ -227,3 +227,7 @@ knowledge-base-riscv/
 converted-md/
 preprocessed_db/
 .terraform/
+
+# eval: drafts and raw results hold copied spec text
+eval/golden_draft.jsonl
+eval/results/
