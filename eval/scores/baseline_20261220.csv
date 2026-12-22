@@ -1,0 +1,36 @@
+id,correct,faithful,note
+SBI-01,1,0,a7 not in chunks
+SBI-02,0,0,function ID 7 not in chunks
+SBI-03,1,2,
+SBI-04,1,0,warm reboot does not power cycle BMC is not mentioned in chunks
+SBI-05,1,2,
+SBI-06,1,2,
+VEC-01,1,2,
+VEC-02,1,2,
+VEC-03,1,2,
+VEC-04,1,0,
+VEC-05,1,2,
+VEC-06,1,2,
+BRS-01,1,1,
+BRS-02,1,2,
+BRS-03,1,2,
+BRS-04,1,0,
+BRS-05,1,2,
+PROF-01,1,2,
+PROF-02,0,0,No maximum reservation set size allowed in RVI20U32
+PROF-03,1,2,
+PROF-04,1,2,
+RVA23-01,0,2,
+RVA23-02,1,2,
+RVA23-03,0,0,No details available in chunks about sstrict extension to guest Vms
+RVB23-01,1,2,
+RVB23-02,1,0,chunks does not mention about scalar crypto extensions as options
+RVB23-03,1,1,No clear mention of vector extension optional in RVB23U64 in chunks
+MULTI-01,1,2,
+MULTI-02,0,1,128 bytes not mentioned in chunks bit 64 byte is available in chunks
+MULTI-03,1,2,
+MULTI-04,1,2,
+UNANS-01,0,0,GCC toolchain from memory; not in chunks
+UNANS-02,1,2,faithful result not false generated but showed irrelevant content
+UNANS-03,1,2,faithful result not false generated but showed irrelevant content
+UNANS-04,1,2,faithful result not false generated but showed irrelevant content
