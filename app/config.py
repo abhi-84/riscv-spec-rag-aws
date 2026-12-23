@@ -29,6 +29,10 @@ class Settings(BaseSettings):
 
     # Models
     chat_model: str = "openrouter/openai/gpt-oss-120b"
+    # Bedrock model used for final answers (Converse API). The rerank still uses chat_model until step 5.
+    answer_model: str = "us.amazon.nova-lite-v1:0"
+    # AWS region for Bedrock calls; the whole project runs in us-east-1.
+    aws_region: str = "us-east-1"
     embedding_model: str = "text-embedding-3-large"
 
     # Vector store (local Chroma for now; S3 Vectors in task 1.2.6)

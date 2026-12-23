@@ -7,3 +7,5 @@ chromadb
 tenacity
 python-dotenv
 pytest
+boto3
+botocore[crt]

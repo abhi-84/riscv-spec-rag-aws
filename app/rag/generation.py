@@ -1,7 +1,7 @@
 """Generation: build the RAG prompt and produce the answer."""
 from tenacity import retry
 
-from app.rag.llm import chat, retry_policy
+from app.rag.llm import answer, retry_policy
 from app.rag.retrieval import Result, fetch_context
 
 SYSTEM_PROMPT = """
@@ -31,7 +31,9 @@ def make_rag_messages(question: str, history: list[dict], chunks: list[Result]) 
 
 @retry(**retry_policy)
 def _generate(messages: list[dict]) -> str:
-    return chat(messages).choices[0].message.content
+#    return chat(messages).choices[0].message.content
+# Final answer from Bedrock Nova (step 2). Retrieval and rerank are unchanged.
+    return answer(messages)
 
 
 def answer_question(question: str, history: list[dict] | None = None) -> tuple[str, list[Result]]:
